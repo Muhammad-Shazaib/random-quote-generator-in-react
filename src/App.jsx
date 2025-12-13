@@ -1,18 +1,7 @@
-import { useState } from 'react'
-import './App.css'
-import { RandomQuote } from './Components/RandomQuote/RandomQuote'
+import RandomQuote from "./Components/RandomQuote/RandomQuote";
 
 function App() {
-  const [count, setCount] = useState(0)
-
-  return (
-    <>
-      <div>
-       <RandomQuote/>
-      </div>
-     
-    </>
-  )
+  return <RandomQuote />;
 }
 
-export default App
+export default App;
